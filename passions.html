@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passions — Rayane Ouertani</title>
+<meta name="claude:search" content="Page passions d'un portfolio étudiant au thème moto trail. La moto est présentée en grand avec une photo du pilote et deux cartes sur la mécanique et la concentration, suivies de la cuisine, du football, de la randonnée et du voyage avec trois photos chacun.">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="index.html" class="logo">Rayane <b>Ouertani</b> <span class="plate">R&amp;T2</span></a>
+    <nav class="links" aria-label="Navigation">
+      <a href="index.html"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
+      <a href="projets.html"><span lang="fr">Atelier</span><span lang="en">Workshop</span></a>
+      <a href="passions.html" aria-current="page">Passions</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="dash">
+      <svg class="tacho" viewBox="0 0 46 46" aria-hidden="true">
+        <path d="M7.4 34 A18 18 0 1 1 38.6 34" fill="none" stroke="#2a2a35" stroke-width="4" stroke-linecap="round"/>
+        <path d="M41 25 A18 18 0 0 1 38.6 34" fill="none" stroke="#ff4141" stroke-width="4"/>
+        <line class="needle" x1="23" y1="25" x2="23" y2="10" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="23" cy="25" r="3" fill="#efedf5"/>
+      </svg>
+      <span class="gear" title="Rapport engagé">N</span>
+      <div class="lang" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+    </div>
+  </div>
+  <div class="rpm"></div>
+</header>
+
+<section class="head" data-gear="N">
+  <svg class="topo" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g transform="translate(980 240) rotate(15)"><ellipse rx="70" ry="38"/><ellipse rx="140" ry="78"/><ellipse rx="220" ry="122"/><ellipse rx="310" ry="170"/><ellipse rx="410" ry="222"/></g>
+  </svg>
+  <div class="wrap" style="position:relative">
+    <span class="kicker"><span lang="fr">Hors circuit</span><span lang="en">Off track</span></span>
+    <h1><span lang="fr">Mes passions</span><span lang="en">My passions</span></h1>
+    <p><span lang="fr">Ce qui me définit au-delà des études.</span><span lang="en">What defines me beyond my studies.</span></p>
+  </div>
+</section>
+
+<!-- ═══ MOTO ═══ -->
+<style>
+.ride{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,64px);align-items:start}
+.ride .photo{position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line);aspect-ratio:9/14;max-width:380px}
+.ride .photo img{width:100%;height:100%;object-fit:cover}
+.ride .photo span{position:absolute;left:12px;top:12px;font:700 12px var(--mono);background:var(--violet);color:#fff;padding:4px 9px;border-radius:6px}
+.ride .lead{font-size:18px;color:var(--metal);max-width:60ch}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.duo .card{padding:24px}
+.duo svg{width:40px;height:40px;stroke:var(--sand);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.duo h3{font-size:26px}
+.duo .sub{color:#cdb8ff;font-weight:600;font-size:14px;margin:4px 0 10px;display:block}
+.duo p{color:var(--metal);font-size:15px}
+@media(max-width:860px){.ride{grid-template-columns:1fr}.ride .photo{max-width:300px}.duo{grid-template-columns:1fr}}
+</style>
+<section class="band" data-gear="1">
+  <div class="wrap ride">
+    <figure class="photo reveal" style="margin:0"><img src="img/moto.webp" alt="Ma moto" loading="lazy" width="360" height="640"><span>MODE TRAIL</span></figure>
+    <div class="reveal">
+      <span class="kicker"><span lang="fr">Passion n°1</span><span lang="en">Passion #1</span></span>
+      <h2><span lang="fr">Ma passion moto</span><span lang="en">My motorcycle passion</span></h2>
+      <p class="lead" lang="fr" style="margin-top:14px">La moto, c'est bien plus qu'un moyen de transport — c'est une philosophie, un état d'esprit. Chaque trajet est une expérience unique où la concentration, la technique et la liberté se mêlent. Cette passion m'a appris la rigueur, le respect de la mécanique et l'importance du diagnostic : des qualités que je retrouve directement dans mon quotidien en BUT Réseaux et Télécommunications.</p>
+      <p class="lead" lang="en" style="margin-top:14px">Motorcycles are much more than a means of transport — it's a philosophy, a mindset. Every ride is a unique experience where focus, technique and freedom come together. This passion has taught me rigor, respect for mechanics and the importance of systematic diagnosis: qualities I directly apply in my Networks and Telecommunications studies.</p>
+      <div class="duo">
+        <div class="card">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M26 5a7 7 0 0 0-6 10L7 28a3 3 0 0 0 5 5l13-13a7 7 0 0 0 10-6l-4 2-4-1-1-4 4-2"/></svg>
+          <h3><span lang="fr">Mécanique &amp; technique</span><span lang="en">Mechanics &amp; technology</span></h3>
+          <span class="sub"><span lang="fr">Comprendre pour mieux maîtriser</span><span lang="en">Understanding to master</span></span>
+          <p lang="fr">S'intéresser à la moto, c'est forcément s'intéresser à ce qui se passe sous le carénage. Moteur, carburation, électronique embarquée — comprendre le fonctionnement d'une moto m'a donné le goût du diagnostic technique, que j'applique aujourd'hui en réseau et en systèmes embarqués.</p>
+          <p lang="en">Being passionate about motorcycles means being curious about what's under the fairing. Engine, carburation, onboard electronics — understanding how a motorcycle works gave me a taste for technical diagnosis, which I now apply to networking and embedded systems.</p>
+          <div class="tags"><span lang="fr">Mécanique</span><span lang="en">Mechanics</span><span lang="fr">Diagnostic</span><span lang="en">Diagnosis</span><span lang="fr">Électronique embarquée</span><span lang="en">Embedded electronics</span></div>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14 36 19 4M26 36 21 4M20 10v3M20 18v4M20 27v4"/></svg>
+          <h3><span lang="fr">Liberté &amp; concentration</span><span lang="en">Freedom &amp; focus</span></h3>
+          <span class="sub"><span lang="fr">L'équilibre entre passion et discipline</span><span lang="en">The balance between passion and discipline</span></span>
+          <p lang="fr">Rouler à moto demande une concentration totale et une lecture permanente de l'environnement — exactement comme analyser une topologie réseau ou déboguer un système embarqué. Cette passion m'a appris à rester calme face aux imprévus et à anticiper les problèmes.</p>
+          <p lang="en">Riding a motorcycle requires total concentration and constant awareness of your surroundings — much like analyzing a network topology or debugging an embedded system. This passion has taught me to stay calm under pressure and anticipate problems before they arise.</p>
+          <div class="tags"><span>Concentration</span><span>Anticipation</span><span lang="fr">Sang-froid</span><span lang="en">Cool-headedness</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ AUTRES PASSIONS ═══ -->
+<style>
+.others{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.hobby{padding:22px}
+.hobby .t{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.hobby svg{width:38px;height:38px;flex:none;padding:7px;border-radius:10px;background:var(--violet-soft);stroke:#cdb8ff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hobby h3{font-size:28px}
+.hobby p{color:var(--metal);font-size:15px}
+.pics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:14px}
+.pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;background:#000}
+@media(max-width:860px){.others{grid-template-columns:1fr}}
+</style>
+<section class="band alt" data-gear="2">
+  <div class="wrap">
+    <div class="sec-head"><div>
+      <span class="kicker"><span lang="fr">Les autres étapes</span><span lang="en">Other stages</span></span>
+      <h2><span lang="fr">Quand je ne roule pas</span><span lang="en">When I'm not riding</span></h2>
+    </div></div>
+    <div class="others">
+      <article class="card hobby reveal">
+        <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="13" r="7"/><path d="M17 13h5"/></svg><h3><span lang="fr">Cuisine</span><span lang="en">Cooking</span></h3></div>
+        <p lang="fr">La cuisine est pour moi bien plus qu'une nécessité quotidienne — c'est un véritable art. Chaque recette est une aventure, chaque plat une toile où saveurs, couleurs et textures se mélangent pour créer quelque chose d'unique.</p>
+        <p lang="en">Cooking is much more than a daily necessity for me — it's a true art. Each recipe is an adventure, each dish a blank canvas where flavors, colors and textures blend to create something unique and delicious.</p>
+        <div class="pics"><img src="img/cuisine1.webp" alt="Plat cuisiné maison" loading="lazy"><img src="img/cuisine2.webp" alt="Burgers maison" loading="lazy"><img src="img/cuisine3.webp" alt="Assiettes de riz" loading="lazy"></div>
+      </article>
+      <article class="card hobby reveal">
+        <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10z"/></svg><h3>Football</h3></div>
+        <p lang="fr">Le football n'est pas qu'un simple sport — c'est une véritable passion depuis mon plus jeune âge. Que ce soit sur le terrain ou devant un écran, chaque match est une nouvelle histoire, une nouvelle émotion.</p>
+        <p lang="en">Football is not just a sport for me — it's a true passion since I was young. Whether on the field or watching, each game is a new story, a new emotion that feeds my love for this universal sport.</p>
+        <div class="pics"><img src="img/foot1.webp" alt="Ballon et crampons sur le terrain" loading="lazy"><img src="img/foot2.webp" alt="Terrain de football de nuit" loading="lazy"><img src="img/foot3.webp" alt="Sur le terrain synthétique" loading="lazy"></div>
+      </article>
+      <article class="card hobby reveal">
+        <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 20 6-11 4 6 3-4 5 9z"/></svg><h3><span lang="fr">Randonnée</span><span lang="en">Hiking</span></h3></div>
+        <p lang="fr">La randonnée est ma façon de me reconnecter avec la nature. Chaque sentier parcouru est une aventure unique — l'occasion de découvrir des paysages à couper le souffle et de me ressourcer loin du quotidien.</p>
+        <p lang="en">Hiking is my way of reconnecting with nature. Each trail traveled is a unique adventure — an opportunity to discover breathtaking landscapes and recharge in the great outdoors.</p>
+        <div class="pics"><img src="img/rando1.webp" alt="Chemin forestier" loading="lazy"><img src="img/rando2.webp" alt="Vue sur un lac de montagne" loading="lazy"><img src="img/rando4.webp" alt="Sentier en montagne" loading="lazy"></div>
+      </article>
+      <article class="card hobby reveal">
+        <div class="t"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 22 6l-5 13-4-5zM13 14l9-8"/></svg><h3><span lang="fr">Voyage</span><span lang="en">Travel</span></h3></div>
+        <p lang="fr">Voyager, c'est bien plus que changer de lieu — c'est ouvrir son esprit à de nouvelles cultures et perspectives. Chaque destination enrichit ma compréhension du monde et me permet de grandir en tant que personne.</p>
+        <p lang="en">Traveling is much more than changing location — it's opening your mind to new cultures and perspectives. Each destination enriches my understanding of the world and allows me to grow as a person.</p>
+        <div class="pics"><img src="img/voyage1.webp" alt="Plage au coucher du soleil" loading="lazy"><img src="img/voyage2.webp" alt="Montagnes enneigées" loading="lazy"><img src="img/voyage3.webp" alt="Terrasse face à la mer" loading="lazy"></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="road"></div>
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Rayane Ouertani — Portfolio BUT R&amp;T · IUT de Luminy</span>
+  <a href="https://www.linkedin.com/in/rayane-ouertani/">LinkedIn</a>
+</div></footer>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rayane Ouertani — Portfolio</title>
-<meta name="claude:search" content="Portfolio bilingue d'un étudiant en BUT Réseaux et Télécommunications, sur le thème de la moto trail. Page d'accueil avec photo dans un écran de bord, fiche technique du profil et compétences affichées en compteurs. Fond noir carbone, accents violets et sable, comme un roadbook de rallye.">
+<title>Rayane Ouertani, portfolio</title>
+<meta name="claude:search" content="Portfolio bilingue d'un étudiant en BUT Réseaux et Télécommunications, dans un style automobile haut de gamme. À l'ouverture, les phares d'une moto et d'une voiture s'allument dans un parking sombre, puis viennent la fiche de profil et les compétences en compteurs. Noir profond, blanc chaud, accent violet.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -12,227 +18,223 @@
 
 <header class="nav">
   <div class="wrap">
-    <a href="index.html" class="logo">Rayane <b>Ouertani</b> <span class="plate">R&amp;T2</span></a>
-    <nav class="links" aria-label="Navigation">
+    <a href="index.html" class="logo">Rayane <span>Ouertani</span></a>
+    <nav class="links" aria-label="Navigation principale">
       <a href="index.html" aria-current="page"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
       <a href="projets.html"><span lang="fr">Atelier</span><span lang="en">Workshop</span></a>
       <a href="passions.html">Passions</a>
       <a href="contact.html">Contact</a>
     </nav>
     <div class="dash">
-      <svg class="tacho" viewBox="0 0 46 46" aria-hidden="true">
-        <path d="M7.4 34 A18 18 0 1 1 38.6 34" fill="none" stroke="#2a2a35" stroke-width="4" stroke-linecap="round"/>
-        <path d="M41 25 A18 18 0 0 1 38.6 34" fill="none" stroke="#ff4141" stroke-width="4"/>
-        <line class="needle" x1="23" y1="25" x2="23" y2="10" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"/>
-        <circle cx="23" cy="25" r="3" fill="#efedf5"/>
+      <svg class="tacho" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M7.3 32.5 A17 17 0 1 1 36.7 32.5" fill="none" stroke="#26262d" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M39 24 A17 17 0 0 1 36.7 32.5" fill="none" stroke="#ff4a4a" stroke-width="3.5"/>
+        <line class="needle" x1="22" y1="24" x2="22" y2="10" stroke="#9466ff" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="22" cy="24" r="2.6" fill="#f3f1ec"/>
       </svg>
-      <span class="gear" title="Rapport engagé">N</span>
-      <div class="lang" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+      <span class="gear" title="Section en cours">N</span>
+      <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
     </div>
   </div>
   <div class="rpm"></div>
 </header>
 
-<!-- ═══ HERO : la grille de départ ═══ -->
+<main>
+
 <style>
-.hero{position:relative;overflow:hidden;padding:clamp(40px,6vw,88px) 0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center;position:relative}
-.hero h1{font-size:clamp(56px,10vw,118px);line-height:.92;margin:6px 0 18px;animation:speed .9s cubic-bezier(.2,.8,.2,1) both}
-.hero h1 span{display:block;color:var(--violet)}
-@keyframes speed{from{opacity:0;transform:translateX(-60px) skewX(-12deg);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
-.hero .lead{font-size:18px;color:var(--metal);max-width:46ch;margin-bottom:22px}
-.badges{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-.badges>span{font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--metal)}
-.badges>span.on{border-color:var(--violet);color:#d9cbff;background:var(--violet-soft)}
-.tft{position:relative;background:#000;border-radius:28px;padding:12px;border:1px solid var(--line);box-shadow:0 30px 80px -20px rgba(139,92,246,.45),inset 0 0 0 2px #111;max-width:420px;justify-self:center;width:100%}
-.tft .screen{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5}
-.tft img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-.tft .screen::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 28%,transparent 62%,rgba(0,0,0,.85))}
-.hud{position:absolute;z-index:1;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center;font:700 13px var(--mono)}
-.hud.t{top:12px}.hud.b{bottom:14px;align-items:end}
-.chip{background:var(--violet);color:#fff;padding:4px 9px;border-radius:6px}
-.big{font:700 44px/1 var(--mono);color:var(--ink)}
-.big small{display:block;font-size:11px;color:var(--sand);letter-spacing:.04em}
-.tft .bar{display:flex;gap:3px;margin-top:6px}
-.tft .bar i{width:10px;height:14px;border-radius:2px;background:var(--violet)}
-.tft .bar i:nth-child(n+7){background:#333}
-@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.tft{max-width:340px}}
+.hero { padding: clamp(44px, 6vw, 76px) 0 clamp(48px, 6vw, 84px); text-align: center; }
+.hero h1 { font-size: clamp(40px, 6.8vw, 92px); line-height: .95; letter-spacing: -0.025em; }
+.hero .lead { max-width: 58ch; margin: 0 auto 26px; color: var(--metal); font-size: 18px; }
+.hero .btns { justify-content: center; }
+
+.ign { position: relative; overflow: hidden; height: clamp(230px, 27.3vw, 330px); max-width: 1320px; margin: clamp(26px, 4vw, 44px) auto; background: #000; }
+.ign::after { content: ''; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, var(--bg), transparent 13%, transparent 87%, var(--bg)), linear-gradient(0deg, var(--bg), transparent 26%); }
+.stage { position: absolute; top: 0; left: 50%; height: 100%; aspect-ratio: 4 / 1; transform: translateX(-50%); }
+.stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.stage .base { filter: brightness(.13) saturate(.4); }
+.stage .lit { --lit: -40%;
+  -webkit-mask-image: radial-gradient(ellipse 55% 130% at 50% 62%, #000 var(--lit), transparent calc(var(--lit) + 30%));
+          mask-image: radial-gradient(ellipse 55% 130% at 50% 62%, #000 var(--lit), transparent calc(var(--lit) + 30%)); }
+.g { position: absolute; translate: -50% -50%; border-radius: 50%; opacity: 0; pointer-events: none; mix-blend-mode: screen; filter: blur(1.5px);
+  background: radial-gradient(closest-side, rgba(240, 246, 255, .98), rgba(150, 180, 255, .5) 45%, transparent); }
+.g.b { width: 6%; aspect-ratio: 2 / 1; }
+.g.c { width: 10%; aspect-ratio: 3 / 1; }
+.g.b1 { left: 45.8%; top: 56%; } .g.b2 { left: 54.2%; top: 55.5%; }
+.g.c1 { left: 37.7%; top: 63.5%; } .g.c2 { left: 62%; top: 63%; }
+.floor { position: absolute; left: 50%; top: 93%; width: 46%; height: 22%; translate: -50% -50%; opacity: 0;
+  background: radial-gradient(closest-side, rgba(200, 215, 255, .16), transparent); }
+
+.ign.on .g.b { animation: blink .9s .35s forwards; }
+.ign.on .g.c { animation: sweep .75s 1.15s cubic-bezier(.3, .7, .2, 1) forwards; }
+.ign.on .lit { animation: litup 2.6s 1.6s cubic-bezier(.4, 0, .2, 1) forwards; }
+.ign.on .floor { animation: fade 2s 1.8s forwards; }
+@keyframes blink { 0% { opacity: 0 } 14% { opacity: 1 } 28% { opacity: .1 } 42% { opacity: 1 } 56% { opacity: .2 } 100% { opacity: .7 } }
+@keyframes sweep { from { opacity: 0; scale: .12 1 } to { opacity: .65; scale: 1 1 } }
+@keyframes litup { to { --lit: 170% } }
+@keyframes fade { to { opacity: 1 } }
+html:not(.js) .stage .lit { --lit: 200%; }
+@media (prefers-reduced-motion: reduce) { .stage .lit { --lit: 200%; } .g.b { opacity: .7; } .g.c { opacity: .65; } .floor { opacity: 1; } }
+
+.replay { all: unset; cursor: pointer; font: 500 14px var(--font); color: var(--metal); text-decoration: underline; text-underline-offset: 4px; padding: 12px 4px; }
+.replay:hover { color: var(--ink); }
 </style>
 <section class="hero" data-gear="N">
-  <svg class="topo" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g transform="translate(900 330) rotate(-18)"><ellipse rx="60" ry="34"/><ellipse rx="120" ry="70"/><ellipse rx="185" ry="112"/><ellipse rx="255" ry="150"/><ellipse rx="330" ry="196"/><ellipse rx="410" ry="240"/><ellipse rx="495" ry="290"/><ellipse rx="590" ry="345"/></g>
-    <g transform="translate(120 640) rotate(12)"><ellipse rx="80" ry="40"/><ellipse rx="160" ry="84"/><ellipse rx="250" ry="130"/><ellipse rx="350" ry="182"/></g>
-  </svg>
   <div class="wrap">
+    <h1>Rayane Ouertani</h1>
+  </div>
+  <figure class="ign" style="margin-inline:auto">
+    <div class="stage">
+      <img class="base" src="img/moto-nuit.webp" alt="" width="1320" height="330" fetchpriority="high">
+      <img class="lit" src="img/moto-nuit.webp" alt="Une moto sportive et une voiture, phares allumés, dans un parking sombre" width="1320" height="330" fetchpriority="high">
+      <i class="g b b1"></i><i class="g b b2"></i><i class="g c c1"></i><i class="g c c2"></i><i class="floor"></i>
+    </div>
+  </figure>
+  <div class="wrap">
+    <p class="lead">
+      <span lang="fr">Étudiant en BUT Réseaux &amp; Télécommunications, parcours Cybersécurité, à l'IUT de Luminy (Marseille).</span>
+      <span lang="en">BUT Networks &amp; Telecommunications student, Cybersecurity track, at IUT de Luminy (Marseille).</span>
+    </p>
+    <div class="btns">
+      <a class="btn main" href="projets.html"><span lang="fr">Voir mes projets</span><span lang="en">See my projects</span></a>
+      <a class="btn" href="contact.html"><span lang="fr">M'écrire</span><span lang="en">Write to me</span></a>
+    </div>
+    <p style="margin:18px 0 0"><button class="replay" type="button"><span lang="fr">Rallumer les phares</span><span lang="en">Turn the lights on again</span></button></p>
+  </div>
+</section>
+
+<style>
+.spec { display: grid; grid-template-columns: minmax(0, .72fr) minmax(0, 1.28fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.portrait { margin: 0; aspect-ratio: 4 / 5; border-radius: 2px; }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
+.sheet { width: 100%; border-collapse: collapse; margin: 26px 0 30px; font-size: 15.5px; }
+.sheet th, .sheet td { text-align: left; padding: 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.sheet th { color: var(--metal); font-weight: 400; width: 36%; padding-right: 16px; }
+.sheet td { font-weight: 600; }
+.spec h3 { margin: 28px 0 10px; }
+@media (max-width: 820px) { .spec { grid-template-columns: 1fr; } .portrait { max-width: 320px; } }
+</style>
+<section class="band rule" id="profil" data-gear="1">
+  <div class="wrap spec">
+    <figure class="portrait zoom">
+      <img src="img/rayane.webp" alt="Portrait de Rayane Ouertani" loading="lazy" width="562" height="1000">
+    </figure>
     <div>
-      <span class="kicker"><span lang="fr">Portfolio BUT R&amp;T · IUT de Luminy</span><span lang="en">BUT Networks &amp; Telecom portfolio · IUT de Luminy</span></span>
-      <h1>Rayane <span>Ouertani</span></h1>
-      <p class="lead">
-        <span lang="fr">Étudiant en Réseaux &amp; Télécommunications à Marseille, en route vers la cybersécurité.</span>
-        <span lang="en">Networks &amp; Telecom student in Marseille, heading for cybersecurity.</span>
-      </p>
-      <div class="badges">
-        <span class="on"><span lang="fr">BUT R&amp;T — 2e année</span><span lang="en">BUT R&amp;T — Year 2</span></span>
-        <span class="on"><span lang="fr">Parcours Cybersécurité</span><span lang="en">Cybersecurity track</span></span>
-        <span><span lang="fr">Réseaux Cisco</span><span lang="en">Cisco networks</span></span>
-        <span><span lang="fr">Systèmes embarqués</span><span lang="en">Embedded systems</span></span>
-        <span><span lang="fr">Passionné de moto</span><span lang="en">Motorcycle enthusiast</span></span>
+      <span class="label"><span lang="fr">Fiche technique</span><span lang="en">Spec sheet</span></span>
+      <h2><span lang="fr">Mon profil</span><span lang="en">My profile</span></h2>
+      <table class="sheet">
+        <tr><th lang="fr">Nom</th><th lang="en">Name</th><td>Rayane Ouertani, 19 <span lang="fr">ans</span><span lang="en">years old</span></td></tr>
+        <tr><th lang="fr">Formation</th><th lang="en">Degree</th><td><span lang="fr">BUT Réseaux &amp; Télécommunications, 2e année</span><span lang="en">BUT Networks &amp; Telecommunications, year 2</span></td></tr>
+        <tr><th lang="fr">Parcours</th><th lang="en">Track</th><td><span lang="fr">Cybersécurité</span><span lang="en">Cybersecurity</span></td></tr>
+        <tr><th lang="fr">Établissement</th><th lang="en">School</th><td>IUT de Luminy, Aix-Marseille Université</td></tr>
+        <tr><th lang="fr">Ville</th><th lang="en">City</th><td>Marseille</td></tr>
+        <tr><th lang="fr">Langues du site</th><th lang="en">Site languages</th><td>Français, English</td></tr>
+      </table>
+      <p lang="fr">Bonjour, je m'appelle Rayane Ouertani. Je suis étudiant en deuxième année de BUT Réseaux &amp; Télécommunications, parcours Cybersécurité, à l'IUT de Luminy à Marseille. Ce portfolio présente mon parcours, les compétences acquises en première année et les projets concrets sur lesquels j'ai travaillé.</p>
+      <p lang="en">Hello, I'm Rayane Ouertani. I am a second-year student in Networks &amp; Telecommunications (Cybersecurity track) at IUT de Luminy in Marseille. This portfolio presents my background, the skills I built in my first year and the concrete projects I have worked on.</p>
+      <h3><span lang="fr">Ce site est une SAÉ</span><span lang="en">This site is a SAÉ project</span></h3>
+      <p class="muted" lang="fr">C'est un CV interactif bilingue (FR / EN) que j'ai conçu et développé en HTML, CSS et JavaScript, prêt à être hébergé. Il montre que je sais associer compétences techniques et communication professionnelle, et il suit mon évolution au fil du BUT.</p>
+      <p class="muted" lang="en">It is a bilingual interactive CV (FR / EN) that I designed and built in HTML, CSS and JavaScript, ready to host. It shows that I can combine technical skills with professional communication, and it follows my progress through the BUT.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.cluster { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+.cluster > div { background: var(--panel); }
+.cluster .big { display: grid; place-items: center; align-content: center; padding: clamp(24px, 4vw, 44px); text-align: center; }
+.cluster .small { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); }
+.cluster .small > div { background: var(--panel); padding: 22px 16px 20px; text-align: center; }
+.gauge svg { display: block; margin: 0 auto 8px; height: auto; aspect-ratio: 1; }
+.big .gauge svg { width: min(280px, 100%); }
+.small .gauge svg { width: min(140px, 100%); }
+.gauge .trk { fill: none; stroke: #24242b; stroke-width: 7; stroke-dasharray: 245 400; }
+.gauge .red { fill: none; stroke: var(--red); stroke-width: 7; stroke-dasharray: 0 196 49 400; opacity: .8; }
+.gauge .fill { fill: none; stroke: var(--violet); stroke-width: 7; stroke-dasharray: 0 400; transition: stroke-dasharray .7s cubic-bezier(.3, 1.2, .5, 1); }
+.gauge .nd { stroke: var(--ink); stroke-width: 2.5; stroke-linecap: round; transform-origin: 60px 60px; transform: rotate(-135deg); transition: transform .7s cubic-bezier(.3, 1.2, .5, 1); }
+.gauge .hub { fill: var(--gold); }
+.gauge .tick { stroke: #3a3a44; stroke-width: 1.5; }
+.zone { display: block; font-weight: 600; font-size: 14px; color: var(--gold); }
+.gauge h3 { font-stretch: 100%; font-weight: 600; font-size: 16px; line-height: 1.35; margin-top: 4px; }
+.big .gauge h3 { font-size: 22px; font-stretch: 112%; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 20px; color: var(--metal); font-size: 14.5px; }
+.legend b { color: var(--ink); font-weight: 600; }
+.legend i { display: inline-block; width: 18px; height: 3px; margin-right: 8px; vertical-align: middle; }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px 48px; align-items: end; margin-bottom: 34px; }
+.intro p { margin: 0; color: var(--metal); }
+@media (max-width: 820px) { .cluster, .intro { grid-template-columns: 1fr; } }
+</style>
+<section class="band rule" id="competences" data-gear="2">
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <span class="label"><span lang="fr">Tableau de bord</span><span lang="en">Dashboard</span></span>
+        <h2><span lang="fr">Mon avancée technique</span><span lang="en">My technical progress</span></h2>
       </div>
-      <div class="btns">
-        <a class="btn main" href="projets.html"><span lang="fr">Ouvrir le carnet d'atelier</span><span lang="en">Open the workshop log</span> →</a>
-        <a class="btn" href="contact.html"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></a>
-      </div>
+      <p><span lang="fr">Chaque compteur montre où j'en suis : en rodage, en croisière ou à plein régime. Le réseau, mon domaine principal, a le grand cadran.</span><span lang="en">Each gauge shows where I stand: running in, cruising or full throttle. Networking, my main field, gets the large dial.</span></p>
     </div>
 
-    <div class="tft" aria-label="Photo de Rayane sur sa moto">
-      <div class="screen">
-        <img src="img/moto.webp" alt="Rayane sur sa moto trail noire aux jantes dorées" width="360" height="640">
-        <div class="hud t"><span class="chip">TRAIL</span><span>MARSEILLE · 13</span></div>
-        <div class="hud b">
-          <div class="big">2<small><span lang="fr">ANNÉE BUT</span><span lang="en">BUT YEAR</span></small></div>
-          <div style="text-align:right"><span>R&amp;T · CYBER</span><div class="bar"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="cluster">
+      <div class="big">
+        <div class="gauge" data-v="70">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="18"/><circle class="hub" cx="60" cy="60" r="5"/></svg>
+          <span class="zone"><span lang="fr">Croisière</span><span lang="en">Cruising</span></span>
+          <h3><span lang="fr">Réseaux (Cisco, architecture, IP)</span><span lang="en">Networks (Cisco, architecture, IP)</span></h3>
+        </div>
+      </div>
+      <div class="small">
+        <div class="gauge" data-v="85">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="18"/><circle class="hub" cx="60" cy="60" r="5"/></svg>
+          <span class="zone"><span lang="fr">Plein régime</span><span lang="en">Full throttle</span></span>
+          <h3><span lang="fr">Communication &amp; gestion de projet</span><span lang="en">Communication &amp; project management</span></h3>
+        </div>
+        <div class="gauge" data-v="66">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="18"/><circle class="hub" cx="60" cy="60" r="5"/></svg>
+          <span class="zone"><span lang="fr">Croisière</span><span lang="en">Cruising</span></span>
+          <h3><span lang="fr">Développement web (HTML, CSS, PHP)</span><span lang="en">Web development (HTML, CSS, PHP)</span></h3>
+        </div>
+        <div class="gauge" data-v="50">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="18"/><circle class="hub" cx="60" cy="60" r="5"/></svg>
+          <span class="zone"><span lang="fr">Croisière</span><span lang="en">Cruising</span></span>
+          <h3>Python &amp; MicroPython</h3>
+        </div>
+        <div class="gauge" data-v="45">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="18"/><circle class="hub" cx="60" cy="60" r="5"/></svg>
+          <span class="zone"><span lang="fr">Rodage</span><span lang="en">Running in</span></span>
+          <h3><span lang="fr">MATLAB &amp; traitement du signal</span><span lang="en">MATLAB &amp; signal processing</span></h3>
         </div>
       </div>
     </div>
-  </div>
-</section>
-<div class="road"></div>
 
-<!-- ═══ FICHE TECHNIQUE (profil) ═══ -->
-<style>
-.spec{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,64px);align-items:start}
-.portrait{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/5}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.portrait figcaption{position:absolute;left:12px;bottom:12px;font:700 12px var(--mono);background:rgba(0,0,0,.7);padding:5px 9px;border-radius:6px;color:var(--sand)}
-.sheet{width:100%;border-collapse:collapse;margin:22px 0 28px;font-size:15px}
-.sheet th,.sheet td{text-align:left;padding:11px 0;border-bottom:1px dashed var(--line);vertical-align:top}
-.sheet th{color:var(--metal);font-weight:500;width:38%}
-.sheet td{font-weight:600}
-.spec h3{margin:24px 0 10px;color:var(--sand);font-size:22px}
-@media(max-width:820px){.spec{grid-template-columns:1fr}.portrait{max-width:320px}}
-</style>
-<section class="band" id="profil" data-gear="1">
-  <div class="wrap spec">
-    <figure class="portrait reveal" style="margin:0">
-      <img src="img/rayane.webp" alt="Portrait de Rayane Ouertani" loading="lazy" width="562" height="1000">
-      <figcaption><span lang="fr">PILOTE · N°R</span><span lang="en">RIDER · No.R</span></figcaption>
-    </figure>
-    <div class="reveal">
-      <span class="kicker"><span lang="fr">Fiche technique</span><span lang="en">Spec sheet</span></span>
-      <h2><span lang="fr">Mon profil</span><span lang="en">My profile</span></h2>
-      <table class="sheet">
-        <tr><th><span lang="fr">Pilote</span><span lang="en">Rider</span></th><td>Rayane Ouertani, 19 <span lang="fr">ans</span><span lang="en">years old</span></td></tr>
-        <tr><th><span lang="fr">Formation</span><span lang="en">Degree</span></th><td><span lang="fr">BUT Réseaux &amp; Télécommunications — 2e année</span><span lang="en">BUT Networks &amp; Telecommunications — Year 2</span></td></tr>
-        <tr><th><span lang="fr">Parcours</span><span lang="en">Track</span></th><td><span lang="fr">Cybersécurité</span><span lang="en">Cybersecurity</span></td></tr>
-        <tr><th><span lang="fr">Établissement</span><span lang="en">School</span></th><td>IUT de Luminy, Aix-Marseille Université</td></tr>
-        <tr><th><span lang="fr">Base</span><span lang="en">Based in</span></th><td>Marseille, France</td></tr>
-        <tr><th><span lang="fr">Langues du site</span><span lang="en">Site languages</span></th><td>Français · English</td></tr>
-      </table>
-      <p lang="fr">Bonjour, je m'appelle Rayane Ouertani. Je suis étudiant en deuxième année de BUT Réseaux &amp; Télécommunications, parcours Cybersécurité, à l'IUT de Luminy à Marseille. Ce portfolio présente mon parcours, les compétences acquises en première année et les projets concrets sur lesquels j'ai travaillé.</p>
-      <p lang="en">Hello, I'm Rayane Ouertani. I am a second-year student in Networks &amp; Telecommunications (Cybersecurity track) at IUT de Luminy in Marseille. This portfolio presents my academic journey, the skills I developed in my first year and the concrete projects I've worked on.</p>
-      <h3><span lang="fr">Parcours &amp; construction du CV interactif</span><span lang="en">Background &amp; interactive CV</span></h3>
-      <p lang="fr" class="muted">Ce site est lui-même une SAÉ : un CV interactif bilingue (FR / EN) que j'ai conçu et développé en HTML/CSS, hébergeable directement. Il illustre ma capacité à combiner compétences techniques et communication professionnelle. La navigation claire, les deux langues disponibles et la présentation des projets sont pensées pour montrer mon évolution au fil du BUT.</p>
-      <p lang="en" class="muted">This website is itself a SAÉ project: a bilingual interactive CV (FR/EN) I designed and developed in HTML/CSS, ready to host. It demonstrates my ability to combine technical skills with professional communication. The clear navigation, bilingual support and project showcase are designed to reflect my progress throughout the BUT.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ TABLEAU DE BORD (compétences) ═══ -->
-<style>
-.gauges{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
-.gauge{padding:20px 14px 18px;text-align:center}
-.gauge svg{width:min(150px,100%);height:auto;aspect-ratio:1;margin:0 auto 6px;display:block}
-.gauge .trk{fill:none;stroke:#2a2a35;stroke-width:9;stroke-dasharray:245 400}
-.gauge .red{fill:none;stroke:var(--red);stroke-width:9;stroke-dasharray:0 196 49 400;opacity:.75}
-.gauge .fill{fill:none;stroke:var(--violet);stroke-width:9;stroke-linecap:round;stroke-dasharray:0 400;transition:stroke-dasharray .6s cubic-bezier(.3,1.3,.5,1)}
-.gauge .nd{stroke:var(--ink);stroke-width:3;stroke-linecap:round;transform-origin:60px 60px;transform:rotate(-135deg);transition:transform .6s cubic-bezier(.3,1.3,.5,1)}
-.gauge .hub{fill:var(--sand)}
-.gauge .zone{font:700 14px var(--mono);color:var(--sand)}
-.gauge h3{font-size:clamp(16px,2.2vw,20px);margin-top:6px;font-style:normal;font-family:Inter;font-weight:600;line-height:1.3}
-.legend{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:22px;color:var(--metal);font-size:14px}
-.legend b{font-family:var(--mono);color:var(--ink)}
-.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:middle}
-</style>
-<section class="band alt" id="competences" data-gear="2">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <span class="kicker"><span lang="fr">Tableau de bord</span><span lang="en">Dashboard</span></span>
-        <h2><span lang="fr">Mon avancée technique</span><span lang="en">My technical progress</span></h2>
-      </div>
-      <p><span lang="fr">Chaque compteur indique où j'en suis : en rodage, en régime de croisière ou à plein régime.</span><span lang="en">Each gauge shows where I stand: running-in, cruising or full throttle.</span></p>
-    </div>
-    <div class="gauges">
-      <div class="card gauge" data-v="70"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="20"/><circle class="hub" cx="60" cy="60" r="6"/></svg>
-        <span class="zone"><span lang="fr">CROISIÈRE</span><span lang="en">CRUISING</span></span>
-        <h3><span lang="fr">Réseaux (Cisco, architecture, IP)</span><span lang="en">Networks (Cisco, architecture, IP)</span></h3></div>
-      <div class="card gauge" data-v="50"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="20"/><circle class="hub" cx="60" cy="60" r="6"/></svg>
-        <span class="zone"><span lang="fr">CROISIÈRE</span><span lang="en">CRUISING</span></span>
-        <h3>Python &amp; MicroPython</h3></div>
-      <div class="card gauge" data-v="66"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="20"/><circle class="hub" cx="60" cy="60" r="6"/></svg>
-        <span class="zone"><span lang="fr">CROISIÈRE</span><span lang="en">CRUISING</span></span>
-        <h3><span lang="fr">Développement web (HTML, CSS, PHP)</span><span lang="en">Web development (HTML, CSS, PHP)</span></h3></div>
-      <div class="card gauge" data-v="85"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="20"/><circle class="hub" cx="60" cy="60" r="6"/></svg>
-        <span class="zone"><span lang="fr">PLEIN RÉGIME</span><span lang="en">FULL THROTTLE</span></span>
-        <h3><span lang="fr">Communication &amp; gestion de projet</span><span lang="en">Communication &amp; project management</span></h3></div>
-      <div class="card gauge" data-v="45"><svg viewBox="0 0 120 120" aria-hidden="true"><g transform="rotate(135 60 60)"><circle class="trk" cx="60" cy="60" r="52"/><circle class="red" cx="60" cy="60" r="52"/><circle class="fill" cx="60" cy="60" r="52"/></g><line class="nd" x1="60" y1="60" x2="60" y2="20"/><circle class="hub" cx="60" cy="60" r="6"/></svg>
-        <span class="zone"><span lang="fr">RODAGE</span><span lang="en">RUNNING-IN</span></span>
-        <h3><span lang="fr">MATLAB &amp; traitement du signal</span><span lang="en">MATLAB &amp; signal processing</span></h3></div>
-    </div>
     <div class="legend">
-      <span><i style="background:#555"></i><b lang="fr">Rodage</b><b lang="en">Running-in</b> — <span lang="fr">en apprentissage</span><span lang="en">still learning</span></span>
-      <span><i style="background:var(--violet)"></i><b lang="fr">Croisière</b><b lang="en">Cruising</b> — <span lang="fr">à l'aise en TP</span><span lang="en">comfortable in labs</span></span>
-      <span><i style="background:var(--red)"></i><b lang="fr">Plein régime</b><b lang="en">Full throttle</b> — <span lang="fr">point fort</span><span lang="en">key strength</span></span>
+      <span><i style="background:#55555f"></i><b lang="fr">Rodage</b><b lang="en">Running in</b> : <span lang="fr">en apprentissage</span><span lang="en">still learning</span></span>
+      <span><i style="background:var(--violet)"></i><b lang="fr">Croisière</b><b lang="en">Cruising</b> : <span lang="fr">à l'aise en TP</span><span lang="en">comfortable in labs</span></span>
+      <span><i style="background:var(--red)"></i><b lang="fr">Plein régime</b><b lang="en">Full throttle</b> : <span lang="fr">point fort</span><span lang="en">key strength</span></span>
     </div>
   </div>
 </section>
 
-<!-- ═══ ROADBOOK : les étapes du site ═══ -->
 <style>
-.stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.stage{display:block;padding:24px;text-decoration:none;position:relative}
-.stage .km{font:700 13px var(--mono);color:var(--sand)}
-.stage h3{margin:10px 0 8px;font-size:30px}
-.stage p{color:var(--metal);margin:0 0 14px}
-.stage .go{font-weight:600;color:#cdb8ff}
-.stage svg{position:absolute;top:22px;right:22px;width:44px;height:44px;stroke:var(--violet);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:820px){.stages{grid-template-columns:1fr}}
+.next { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 24px; align-items: end; padding: clamp(36px, 5vw, 56px) 0; text-decoration: none; border-top: 1px solid var(--line); }
+.next strong { font-stretch: 125%; font-weight: 800; font-size: clamp(30px, 5vw, 56px); line-height: 1; transition: color .25s; }
+.next .muted { grid-column: 1; margin: 0; }
+.next .go { grid-row: 1 / span 3; grid-column: 2; font-weight: 600; border-bottom: 1px solid currentColor; padding-bottom: 2px; }
+.next:hover strong { color: var(--violet); }
+@media (max-width: 600px) { .next { grid-template-columns: 1fr; } .next .go { grid-row: auto; grid-column: 1; justify-self: start; margin-top: 10px; } }
 </style>
-<section class="band" data-gear="3">
-  <div class="wrap">
-    <div class="sec-head"><div>
-      <span class="kicker">Roadbook</span>
-      <h2><span lang="fr">Les prochaines étapes</span><span lang="en">Next stages</span></h2>
-    </div></div>
-    <div class="stages">
-      <a class="card stage reveal" href="projets.html">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M28 6a8 8 0 0 0-7 11L7 31a3.5 3.5 0 0 0 5 5l14-14a8 8 0 0 0 11-7l-5 3-4-1-1-4 5-3"/></svg>
-        <span class="km">KM 01</span>
-        <h3><span lang="fr">Carnet d'atelier</span><span lang="en">Workshop log</span></h3>
-        <p><span lang="fr">Mes 4 compétences clés, mon équipe HUBJ-R et mon bilan.</span><span lang="en">My 4 key skills, my HUBJ-R team and my review.</span></p>
-        <span class="go"><span lang="fr">Voir les projets</span><span lang="en">See projects</span> →</span>
-      </a>
-      <a class="card stage reveal" href="passions.html">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 26a14 14 0 0 1 28-4v8H22a8 8 0 0 1-8 6H8z"/><path d="M22 22h14"/></svg>
-        <span class="km">KM 02</span>
-        <h3>Passions</h3>
-        <p><span lang="fr">La moto d'abord, puis cuisine, football, randonnée et voyage.</span><span lang="en">Motorcycles first, then cooking, football, hiking and travel.</span></p>
-        <span class="go"><span lang="fr">Hors circuit</span><span lang="en">Off track</span> →</span>
-      </a>
-      <a class="card stage reveal" href="contact.html">
-        <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="15"/><path d="M22 12v10"/><path d="M15 16a10 10 0 1 0 14 0"/></svg>
-        <span class="km">KM 03</span>
-        <h3>Contact</h3>
-        <p><span lang="fr">Une question, un stage, une collaboration ? Démarrons.</span><span lang="en">A question, an internship, a collaboration? Let's start.</span></p>
-        <span class="go"><span lang="fr">Me contacter</span><span lang="en">Contact me</span> →</span>
-      </a>
-    </div>
-  </div>
-</section>
+<div class="wrap" data-gear="3">
+  <a class="next" href="projets.html">
+    <span class="label" style="margin:0"><span lang="fr">Page suivante</span><span lang="en">Next page</span></span>
+    <strong><span lang="fr">Carnet d'atelier</span><span lang="en">Workshop log</span></strong>
+    <p class="muted"><span lang="fr">Mes quatre compétences clés, mon équipe HUBJ-R et mon bilan de première année.</span><span lang="en">My four key skills, my HUBJ-R team and my first-year review.</span></p>
+    <span class="go"><span lang="fr">Ouvrir</span><span lang="en">Open</span></span>
+  </a>
+</div>
 
-<div class="road"></div>
+</main>
+
 <footer class="foot"><div class="wrap">
-  <span>© 2026 Rayane Ouertani — Portfolio BUT R&amp;T · IUT de Luminy</span>
+  <span>© 2026 Rayane Ouertani, portfolio BUT R&amp;T, IUT de Luminy</span>
   <a href="https://www.linkedin.com/in/rayane-ouertani/">LinkedIn</a>
 </div></footer>
 

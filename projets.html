@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carnet d'atelier — Rayane Ouertani</title>
-<meta name="claude:search" content="Page projets d'un portfolio d'étudiant en réseaux et télécoms, présentée comme un carnet d'atelier de moto. Chaque compétence est un bon d'intervention avec ce qui a été fait, la difficulté et la solution, puis l'équipe de projet et un bilan en trois colonnes.">
+<title>Carnet d'atelier, Rayane Ouertani</title>
+<meta name="claude:search" content="Page projets d'un portfolio d'étudiant en réseaux et télécoms, dans un style automobile haut de gamme. Quatre compétences présentées comme des fiches d'intervention (ce qui a été fait, la difficulté, la solution), puis l'équipe de projet et un bilan de première année.">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -12,202 +18,208 @@
 
 <header class="nav">
   <div class="wrap">
-    <a href="index.html" class="logo">Rayane <b>Ouertani</b> <span class="plate">R&amp;T2</span></a>
-    <nav class="links" aria-label="Navigation">
+    <a href="index.html" class="logo">Rayane <span>Ouertani</span></a>
+    <nav class="links" aria-label="Navigation principale">
       <a href="index.html"><span lang="fr">Accueil</span><span lang="en">Home</span></a>
       <a href="projets.html" aria-current="page"><span lang="fr">Atelier</span><span lang="en">Workshop</span></a>
       <a href="passions.html">Passions</a>
       <a href="contact.html">Contact</a>
     </nav>
     <div class="dash">
-      <svg class="tacho" viewBox="0 0 46 46" aria-hidden="true">
-        <path d="M7.4 34 A18 18 0 1 1 38.6 34" fill="none" stroke="#2a2a35" stroke-width="4" stroke-linecap="round"/>
-        <path d="M41 25 A18 18 0 0 1 38.6 34" fill="none" stroke="#ff4141" stroke-width="4"/>
-        <line class="needle" x1="23" y1="25" x2="23" y2="10" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"/>
-        <circle cx="23" cy="25" r="3" fill="#efedf5"/>
+      <svg class="tacho" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M7.3 32.5 A17 17 0 1 1 36.7 32.5" fill="none" stroke="#26262d" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M39 24 A17 17 0 0 1 36.7 32.5" fill="none" stroke="#ff4a4a" stroke-width="3.5"/>
+        <line class="needle" x1="22" y1="24" x2="22" y2="10" stroke="#9466ff" stroke-width="2.2" stroke-linecap="round"/>
+        <circle cx="22" cy="24" r="2.6" fill="#f3f1ec"/>
       </svg>
-      <span class="gear" title="Rapport engagé">N</span>
-      <div class="lang" role="group" aria-label="Langue"><button data-l="fr">FR</button><button data-l="en">EN</button></div>
+      <span class="gear" title="Section en cours">N</span>
+      <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></div>
     </div>
   </div>
   <div class="rpm"></div>
 </header>
 
+<main>
+
 <section class="head" data-gear="N">
-  <svg class="topo" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-    <g transform="translate(1000 250) rotate(-10)"><ellipse rx="70" ry="38"/><ellipse rx="140" ry="78"/><ellipse rx="220" ry="122"/><ellipse rx="310" ry="170"/><ellipse rx="410" ry="222"/></g>
-  </svg>
-  <div class="wrap" style="position:relative">
-    <span class="kicker"><span lang="fr">Compétences clés · BUT R&amp;T</span><span lang="en">Key skills · BUT R&amp;T</span></span>
+  <div class="wrap">
+    <span class="label"><span lang="fr">Compétences clés du BUT R&amp;T</span><span lang="en">Key BUT R&amp;T skills</span></span>
     <h1><span lang="fr">Carnet d'atelier</span><span lang="en">Workshop log</span></h1>
-    <p><span lang="fr">Comme un bon d'intervention : ce que j'ai fait, la difficulté rencontrée, puis la solution. Quatre compétences travaillées en première année de BUT.</span><span lang="en">Like a repair order: what I did, the challenge I hit, then the fix. Four skills built during my first year of BUT.</span></p>
+    <p><span lang="fr">Chaque fiche se lit comme un bon d'intervention : ce que j'ai fait, la difficulté rencontrée, puis la solution. Ce sont quatre compétences travaillées en première année.</span><span lang="en">Each entry reads like a repair order: what I did, the challenge I hit, then the fix. These are four skills I built in my first year.</span></p>
   </div>
 </section>
 
-<!-- ═══ BONS D'INTERVENTION ═══ -->
 <style>
-.orders{display:grid;gap:28px}
-.order{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);overflow:hidden}
-.order.flip{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
-.order.flip .shot{order:-1}
-.order .body{padding:clamp(22px,3vw,36px)}
-.order .top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-bottom:12px;font:700 13px var(--mono)}
-.order .num{color:var(--sand)}
-.order .badge{color:#cdb8ff;background:var(--violet-soft);padding:3px 9px;border-radius:6px;font-family:Inter;font-weight:600}
-.order h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:12px}
-.order .intro{color:var(--metal)}
-.steps{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
-.steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start}
-.steps svg{width:34px;height:34px;padding:7px;border-radius:8px;background:var(--panel2);stroke:var(--violet);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.steps li.warn svg{stroke:var(--sand)}
-.steps strong{display:block;font-size:14px;color:var(--ink)}
-.steps span{color:var(--metal);font-size:15px}
-.shot{background:#000;position:relative;min-height:260px}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-@media(max-width:860px){.order,.order.flip{grid-template-columns:1fr}.order.flip .shot{order:0}.shot{min-height:220px}}
+.order { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(28px, 5vw, 72px); align-items: center; padding: clamp(44px, 6vw, 80px) 0; border-bottom: 1px solid var(--line); }
+.order:last-child { border-bottom: 0; }
+.order.flip .shot { order: -1; }
+.order h2 { margin: 0 0 14px; font-size: clamp(28px, 3.6vw, 40px); }
+.order .intro-p { color: var(--metal); font-size: 17px; }
+.order dl { margin: 22px 0 0; display: grid; grid-template-columns: 150px minmax(0, 1fr); border-top: 1px solid var(--line); }
+.order dt, .order dd { margin: 0; padding: 13px 0; border-bottom: 1px solid var(--line); }
+.order dt { font-weight: 600; color: var(--ink); padding-right: 16px; }
+.order dt.hard { color: var(--gold); }
+.order dd { color: var(--metal); }
+.shot { margin: 0; aspect-ratio: 4 / 3; background: #000; border-radius: 2px; }
+.shot img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 860px) {
+  .order { grid-template-columns: 1fr; }
+  .order.flip .shot { order: 0; }
+  .order dl { grid-template-columns: 1fr; }
+  .order dt { border-bottom: 0; padding-bottom: 0; }
+}
 </style>
-<section class="band">
-  <div class="wrap orders">
+<div class="wrap">
 
-    <article class="card order reveal" data-gear="1">
-      <div class="body">
-        <div class="top"><span class="num">OR N° 01</span><span class="badge"><span lang="fr">Compétence 1</span><span lang="en">Skill 1</span></span></div>
-        <h2><span lang="fr">Administration réseau &amp; Cisco</span><span lang="en">Network administration &amp; Cisco</span></h2>
-        <p class="intro" lang="fr">Au cours des TP Cisco, j'ai conçu et configuré des topologies réseau réelles : adressage IP, VLANs pour segmenter le trafic, routage statique et protocoles dynamiques (RIP, OSPF).</p>
-        <p class="intro" lang="en">During Cisco lab sessions, I designed and configured real network topologies: IP addressing, VLAN setup for traffic segmentation, static routing and dynamic protocols (RIP, OSPF).</p>
-        <ul class="steps">
-          <li><svg viewBox="0 0 20 20"><path d="M13 3a4 4 0 0 0-4 5l-6 6a1.5 1.5 0 0 0 2 2l6-6a4 4 0 0 0 5-4l-2 1-2-1v-2z"/></svg><div><strong lang="fr">Ce que j'ai fait</strong><strong lang="en">What I did</strong><span lang="fr">Configuration complète de routeurs et switches Cisco dans Packet Tracer, mise en place de VLANs et tests de connectivité inter-sous-réseaux.</span><span lang="en">Full configuration of Cisco routers and switches in Packet Tracer, VLAN setup and cross-subnet connectivity testing.</span></div></li>
-          <li class="warn"><svg viewBox="0 0 20 20"><path d="M10 3 2 17h16zM10 8v4M10 14.5v.5"/></svg><div><strong lang="fr">Difficulté</strong><strong lang="en">Challenge</strong><span lang="fr">Comprendre la hiérarchie réseau et pourquoi segmenter avec des VLANs plutôt que tout mettre sur un seul réseau plat.</span><span lang="en">Understanding network hierarchy and why segmenting with VLANs is better than a flat network.</span></div></li>
-          <li><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-8"/></svg><div><strong>Solution</strong><span lang="fr">Visualiser concrètement les domaines de broadcast et tester les pings entre machines pour observer l'isolation.</span><span lang="en">Visualizing broadcast domains concretely and testing pings between machines to observe the isolation effect.</span></div></li>
-        </ul>
-        <div class="tags"><span>VLAN</span><span>OSPF</span><span lang="fr">Adressage IP</span><span lang="en">IP addressing</span><span>Packet Tracer</span><span>Cisco IOS</span></div>
-      </div>
-      <div class="shot"><img src="img/cisco.webp" alt="TP Cisco réseau" loading="lazy"></div>
-    </article>
+  <article class="order" data-gear="1">
+    <div>
+      <span class="label"><span lang="fr">Compétence 1</span><span lang="en">Skill 1</span></span>
+      <h2><span lang="fr">Administration réseau &amp; Cisco</span><span lang="en">Network administration &amp; Cisco</span></h2>
+      <p class="intro-p" lang="fr">En TP Cisco, j'ai conçu et configuré des topologies réseau réelles : adressage IP, VLANs pour segmenter le trafic, routage statique et protocoles dynamiques (RIP, OSPF).</p>
+      <p class="intro-p" lang="en">In Cisco labs, I designed and configured real network topologies: IP addressing, VLANs to segment traffic, static routing and dynamic protocols (RIP, OSPF).</p>
+      <dl>
+        <dt><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></dt>
+        <dd><span lang="fr">Configuration complète de routeurs et de switches Cisco dans Packet Tracer, mise en place de VLANs et tests de connectivité entre sous-réseaux.</span><span lang="en">Full configuration of Cisco routers and switches in Packet Tracer, VLAN setup and connectivity tests between subnets.</span></dd>
+        <dt class="hard"><span lang="fr">Difficulté</span><span lang="en">Challenge</span></dt>
+        <dd><span lang="fr">Comprendre la hiérarchie réseau, et pourquoi segmenter avec des VLANs plutôt que tout mettre sur un seul réseau plat.</span><span lang="en">Understanding network hierarchy, and why VLAN segmentation beats one flat network.</span></dd>
+        <dt>Solution</dt>
+        <dd><span lang="fr">Visualiser concrètement les domaines de broadcast et lancer des pings entre machines pour observer l'isolation.</span><span lang="en">Picturing broadcast domains concretely and running pings between machines to watch the isolation.</span></dd>
+      </dl>
+      <p class="tags"><span>VLAN</span><span>OSPF</span><span lang="fr">Adressage IP</span><span lang="en">IP addressing</span><span>Packet Tracer</span><span>Cisco IOS</span></p>
+    </div>
+    <figure class="shot zoom"><img src="img/cisco.webp" alt="Capture d'un TP Cisco" loading="lazy" width="1200" height="670"></figure>
+  </article>
 
-    <article class="card order flip reveal" data-gear="2">
-      <div class="body">
-        <div class="top"><span class="num">OR N° 02</span><span class="badge"><span lang="fr">Compétence 2</span><span lang="en">Skill 2</span></span><span class="muted">SAÉ 204</span></div>
-        <h2><span lang="fr">Systèmes embarqués &amp; capteurs</span><span lang="en">Embedded systems &amp; sensors</span></h2>
-        <p class="intro" lang="fr">En SAÉ 204, j'ai collecté des données environnementales (luminosité, UV) via une chaîne de transmission complète depuis une carte STM32 vers un Raspberry Pi avec affichage graphique en temps réel.</p>
-        <p class="intro" lang="en">In SAÉ 204, I collected environmental data (luminosity, UV) via a complete transmission chain from an STM32 board to a Raspberry Pi with real-time graphical display.</p>
-        <ul class="steps">
-          <li><svg viewBox="0 0 20 20"><path d="M13 3a4 4 0 0 0-4 5l-6 6a1.5 1.5 0 0 0 2 2l6-6a4 4 0 0 0 5-4l-2 1-2-1v-2z"/></svg><div><strong lang="fr">Ce que j'ai fait</strong><strong lang="en">What I did</strong><span lang="fr">Programmation de la carte STM32, lecture des capteurs de luminosité et UV, transmission série vers le Raspberry Pi et visualisation des courbes.</span><span lang="en">STM32 programming, reading luminosity and UV sensors, serial transmission to the Raspberry Pi and live data curve visualization.</span></div></li>
-          <li class="warn"><svg viewBox="0 0 20 20"><path d="M10 3 2 17h16zM10 8v4M10 14.5v.5"/></svg><div><strong lang="fr">Difficulté</strong><strong lang="en">Challenge</strong><span lang="fr">Stabiliser la communication entre la carte et le Raspberry Pi et synchroniser l'affichage temps réel des données.</span><span lang="en">Stabilizing communication between the board and Raspberry Pi and synchronizing the real-time data display.</span></div></li>
-          <li><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-8"/></svg><div><strong>Solution</strong><span lang="fr">Travail d'équipe et débogage méthodique du protocole série pour valider la chaîne complète de transmission.</span><span lang="en">Teamwork and methodical serial protocol debugging to validate the full transmission chain.</span></div></li>
-        </ul>
-        <div class="tags"><span>STM32</span><span>Raspberry Pi</span><span lang="fr">Capteurs</span><span lang="en">Sensors</span><span lang="fr">Transmission série</span><span lang="en">Serial</span><span>Python</span></div>
-      </div>
-      <div class="shot"><img src="img/smt32.webp" alt="SAÉ 204 — carte STM32 et capteurs" loading="lazy"></div>
-    </article>
+  <article class="order flip" data-gear="2">
+    <div>
+      <span class="label"><span lang="fr">Compétence 2, SAÉ 204</span><span lang="en">Skill 2, SAÉ 204</span></span>
+      <h2><span lang="fr">Systèmes embarqués &amp; capteurs</span><span lang="en">Embedded systems &amp; sensors</span></h2>
+      <p class="intro-p" lang="fr">En SAÉ 204, j'ai collecté des données environnementales (luminosité, UV) grâce à une chaîne de transmission complète, d'une carte STM32 vers un Raspberry Pi, avec un affichage graphique en temps réel.</p>
+      <p class="intro-p" lang="en">In SAÉ 204, I collected environmental data (light, UV) through a complete transmission chain, from an STM32 board to a Raspberry Pi, with a real-time graphical display.</p>
+      <dl>
+        <dt><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></dt>
+        <dd><span lang="fr">Programmation de la carte STM32, lecture des capteurs de luminosité et d'UV, transmission série vers le Raspberry Pi et tracé des courbes.</span><span lang="en">STM32 programming, reading the light and UV sensors, serial link to the Raspberry Pi and live plotting.</span></dd>
+        <dt class="hard"><span lang="fr">Difficulté</span><span lang="en">Challenge</span></dt>
+        <dd><span lang="fr">Stabiliser la communication entre la carte et le Raspberry Pi, et synchroniser l'affichage en temps réel.</span><span lang="en">Stabilising communication between the board and the Raspberry Pi, and syncing the live display.</span></dd>
+        <dt>Solution</dt>
+        <dd><span lang="fr">Travail d'équipe et débogage méthodique du protocole série pour valider toute la chaîne.</span><span lang="en">Teamwork and methodical debugging of the serial protocol to validate the whole chain.</span></dd>
+      </dl>
+      <p class="tags"><span>STM32</span><span>Raspberry Pi</span><span lang="fr">Capteurs</span><span lang="en">Sensors</span><span lang="fr">Liaison série</span><span lang="en">Serial link</span><span>Python</span></p>
+    </div>
+    <figure class="shot zoom"><img src="img/smt32.webp" alt="Carte STM32 et capteurs de la SAÉ 204" loading="lazy" width="573" height="640"></figure>
+  </article>
 
-    <article class="card order reveal" data-gear="3">
-      <div class="body">
-        <div class="top"><span class="num">OR N° 03</span><span class="badge"><span lang="fr">Compétence 3</span><span lang="en">Skill 3</span></span></div>
-        <h2><span lang="fr">Traitement du signal &amp; MATLAB</span><span lang="en">Signal processing &amp; MATLAB</span></h2>
-        <p class="intro" lang="fr">En TP traitement du signal, j'ai travaillé sur l'analyse spectrale (FFT), la modulation/démodulation (AM, DSB-SC), le filtrage numérique avec Chebyshev et la quantification du signal.</p>
-        <p class="intro" lang="en">In signal processing labs, I worked on spectral analysis (FFT), modulation/demodulation (AM, DSB-SC), digital filtering with Chebyshev, and signal quantization.</p>
-        <ul class="steps">
-          <li><svg viewBox="0 0 20 20"><path d="M13 3a4 4 0 0 0-4 5l-6 6a1.5 1.5 0 0 0 2 2l6-6a4 4 0 0 0 5-4l-2 1-2-1v-2z"/></svg><div><strong lang="fr">Ce que j'ai fait</strong><strong lang="en">What I did</strong><span lang="fr">Implémentation de filtres numériques sous MATLAB, analyse fréquentielle de signaux et visualisation de la réponse impulsionnelle.</span><span lang="en">Implemented digital filters in MATLAB, frequency analysis of signals and visualization of impulse responses.</span></div></li>
-          <li class="warn"><svg viewBox="0 0 20 20"><path d="M10 3 2 17h16zM10 8v4M10 14.5v.5"/></svg><div><strong lang="fr">Difficulté</strong><strong lang="en">Challenge</strong><span lang="fr">Comprendre la relation entre domaine temporel et fréquentiel, et choisir les bons paramètres de filtre.</span><span lang="en">Understanding the relationship between time and frequency domains, and choosing the right filter parameters.</span></div></li>
-          <li><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-8"/></svg><div><strong>Solution</strong><span lang="fr">Visualiser pas à pas avec MATLAB comment un filtre élimine les hautes fréquences pour saisir les fondamentaux.</span><span lang="en">Step-by-step MATLAB visualization of how a filter removes high frequencies to grasp the fundamentals.</span></div></li>
-        </ul>
-        <div class="tags"><span>MATLAB</span><span>FFT</span><span lang="fr">Filtrage</span><span lang="en">Filtering</span><span>Modulation</span><span>Quantification</span></div>
-      </div>
-      <div class="shot"><img src="img/matlab.webp" alt="TP MATLAB traitement du signal" loading="lazy"></div>
-    </article>
+  <article class="order" data-gear="3">
+    <div>
+      <span class="label"><span lang="fr">Compétence 3</span><span lang="en">Skill 3</span></span>
+      <h2><span lang="fr">Traitement du signal &amp; MATLAB</span><span lang="en">Signal processing &amp; MATLAB</span></h2>
+      <p class="intro-p" lang="fr">En TP de traitement du signal, j'ai travaillé l'analyse spectrale (FFT), la modulation et la démodulation (AM, DSB-SC), le filtrage numérique de Chebyshev et la quantification.</p>
+      <p class="intro-p" lang="en">In signal processing labs, I worked on spectral analysis (FFT), modulation and demodulation (AM, DSB-SC), Chebyshev digital filtering and quantization.</p>
+      <dl>
+        <dt><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></dt>
+        <dd><span lang="fr">Filtres numériques sous MATLAB, analyse fréquentielle de signaux et tracé de la réponse impulsionnelle.</span><span lang="en">Digital filters in MATLAB, frequency analysis of signals and plots of the impulse response.</span></dd>
+        <dt class="hard"><span lang="fr">Difficulté</span><span lang="en">Challenge</span></dt>
+        <dd><span lang="fr">Relier domaine temporel et domaine fréquentiel, et choisir les bons paramètres de filtre.</span><span lang="en">Linking the time and frequency domains, and choosing the right filter parameters.</span></dd>
+        <dt>Solution</dt>
+        <dd><span lang="fr">Observer pas à pas sous MATLAB comment un filtre retire les hautes fréquences.</span><span lang="en">Watching step by step in MATLAB how a filter removes high frequencies.</span></dd>
+      </dl>
+      <p class="tags"><span>MATLAB</span><span>FFT</span><span lang="fr">Filtrage</span><span lang="en">Filtering</span><span>Modulation</span><span>Quantification</span></p>
+    </div>
+    <figure class="shot zoom"><img src="img/matlab.webp" alt="Code MATLAB de traitement du signal" loading="lazy" width="1000" height="972"></figure>
+  </article>
 
-    <article class="card order flip reveal" data-gear="4">
-      <div class="body">
-        <div class="top"><span class="num">OR N° 04</span><span class="badge"><span lang="fr">Compétence 4</span><span lang="en">Skill 4</span></span></div>
-        <h2><span lang="fr">Linux, SQL &amp; scripting</span><span lang="en">Linux, SQL &amp; scripting</span></h2>
-        <p class="intro" lang="fr">J'ai renforcé mes compétences en administration Linux (ext2, quotas, inodes), SQL (conception de schémas, triggers, PDO) et scripting Python/Bash pour l'automatisation de tâches système.</p>
-        <p class="intro" lang="en">I strengthened my skills in Linux administration (ext2, quotas, inodes), SQL (schema design, triggers, PDO), and Python/Bash scripting for system task automation.</p>
-        <ul class="steps">
-          <li><svg viewBox="0 0 20 20"><path d="M13 3a4 4 0 0 0-4 5l-6 6a1.5 1.5 0 0 0 2 2l6-6a4 4 0 0 0 5-4l-2 1-2-1v-2z"/></svg><div><strong lang="fr">Ce que j'ai fait</strong><strong lang="en">What I did</strong><span lang="fr">Administration d'un système de fichiers ext2, écriture de scripts Python pour automatiser des vérifications réseau (NFS, services), requêtes SQL complexes.</span><span lang="en">ext2 filesystem administration, Python scripts to automate network checks (NFS, services), complex SQL queries.</span></div></li>
-          <li class="warn"><svg viewBox="0 0 20 20"><path d="M10 3 2 17h16zM10 8v4M10 14.5v.5"/></svg><div><strong lang="fr">Difficulté</strong><strong lang="en">Challenge</strong><span lang="fr">Maîtriser la gestion des permissions Linux et les subtilités de PDO pour sécuriser les requêtes SQL.</span><span lang="en">Mastering Linux permission management and PDO subtleties for securing SQL queries.</span></div></li>
-          <li><svg viewBox="0 0 20 20"><path d="m4 10 4 4 8-8"/></svg><div><strong>Solution</strong><span lang="fr">Documentation officielle et pratique régulière en TP pour consolider les automatismes.</span><span lang="en">Official documentation and regular lab practice to build solid habits.</span></div></li>
-        </ul>
-        <div class="tags"><span>Linux</span><span>SQL</span><span>PDO</span><span>Python</span><span>Bash</span></div>
-      </div>
-      <div class="shot"><img src="img/linux.webp" alt="TP Linux et SQL" loading="lazy"></div>
-    </article>
+  <article class="order flip" data-gear="4">
+    <div>
+      <span class="label"><span lang="fr">Compétence 4</span><span lang="en">Skill 4</span></span>
+      <h2><span lang="fr">Linux, SQL &amp; scripting</span><span lang="en">Linux, SQL &amp; scripting</span></h2>
+      <p class="intro-p" lang="fr">J'ai renforcé mes bases en administration Linux (ext2, quotas, inodes), en SQL (schémas, triggers, PDO) et en scripts Python et Bash pour automatiser des tâches système.</p>
+      <p class="intro-p" lang="en">I strengthened my basics in Linux administration (ext2, quotas, inodes), SQL (schemas, triggers, PDO) and Python and Bash scripts to automate system tasks.</p>
+      <dl>
+        <dt><span lang="fr">Ce que j'ai fait</span><span lang="en">What I did</span></dt>
+        <dd><span lang="fr">Administration d'un système de fichiers ext2, scripts Python pour vérifier automatiquement le réseau (NFS, services) et requêtes SQL complexes.</span><span lang="en">Administering an ext2 file system, Python scripts that check the network automatically (NFS, services) and complex SQL queries.</span></dd>
+        <dt class="hard"><span lang="fr">Difficulté</span><span lang="en">Challenge</span></dt>
+        <dd><span lang="fr">Maîtriser les permissions Linux et les subtilités de PDO pour sécuriser les requêtes SQL.</span><span lang="en">Mastering Linux permissions and the finer points of PDO to secure SQL queries.</span></dd>
+        <dt>Solution</dt>
+        <dd><span lang="fr">La documentation officielle et une pratique régulière en TP.</span><span lang="en">The official documentation and regular practice in labs.</span></dd>
+      </dl>
+      <p class="tags"><span>Linux</span><span>SQL</span><span>PDO</span><span>Python</span><span>Bash</span></p>
+    </div>
+    <figure class="shot zoom"><img src="img/linux.webp" alt="Schéma réseau d'un TP Linux" loading="lazy" width="1042" height="503"></figure>
+  </article>
 
-  </div>
-</section>
+</div>
 
-<!-- ═══ ÉQUIPE HUBJ-R ═══ -->
 <style>
-.team{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.team .mark{font:800 italic clamp(64px,9vw,120px)/.9 var(--title);white-space:nowrap;color:var(--ink)}
-.team .mark b{color:var(--violet)}
-.team .role{display:inline-block;margin:14px 0 18px;padding:8px 14px;border-radius:8px;background:var(--violet-soft);color:#d9cbff;font-weight:600}
-.plist{display:grid;gap:10px}
-.plist a{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:16px 18px;text-decoration:none}
-.plist strong{font-size:17px}
-.plist small{grid-column:1;color:var(--metal);font-size:14px}
-.plist .sig{grid-row:1/span 2;grid-column:2;align-self:center;font:700 12px var(--mono);color:var(--sand)}
-@media(max-width:820px){.team{grid-template-columns:1fr}}
+.team { background: var(--panel); border-block: 1px solid var(--line); }
+.team .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.team .mark { font-stretch: 125%; font-weight: 800; font-size: clamp(52px, 7.5vw, 96px); line-height: .9; white-space: nowrap; letter-spacing: -0.02em; }
+.team .mark span { color: var(--violet); }
+.team .role { font-size: 19px; font-weight: 600; margin: 18px 0 12px; }
+.plist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.plist a { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 16px; padding: 18px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.plist strong { font-size: 18px; transition: color .2s; }
+.plist a:hover strong { color: var(--violet); }
+.plist small { grid-column: 1; color: var(--metal); font-size: 14.5px; }
+.plist .sig { grid-row: 1 / span 2; grid-column: 2; align-self: center; font-weight: 600; font-size: 14px; color: var(--gold); }
+@media (max-width: 820px) { .team .wrap { grid-template-columns: 1fr; } }
 </style>
-<section class="band alt" data-gear="5">
-  <div class="wrap team">
-    <div class="reveal">
-      <span class="kicker"><span lang="fr">Mon écurie</span><span lang="en">My team</span></span>
-      <div class="mark">HUBJ-<b>R</b></div>
-      <span class="role"><span lang="fr">Le R, c'est moi : l'architecte de l'équipe</span><span lang="en">I'm the R: the team's architect</span></span>
-      <p class="muted"><span lang="fr">L'équipe HUBJ documente ses SAÉ sur son propre site : démarche technique, choix d'architecture, difficultés et solutions. J'ai rejoint l'équipe en deuxième année ; depuis, les projets sont signés HUBJ-R. Mon rôle : dessiner les plans et concevoir l'infrastructure.</span><span lang="en">Team HUBJ documents its SAÉ projects on its own website: technical approach, architecture choices, challenges and solutions. I joined the team in second year; since then, projects are signed HUBJ-R. My role: drawing the plans and designing the infrastructure.</span></p>
-      <a class="btn main" href="https://projects.hubj.academy.skynium.fr/"><span lang="fr">Voir le site des projets</span><span lang="en">Visit the projects site</span> ↗</a>
+<section class="band team" data-gear="5">
+  <div class="wrap">
+    <div>
+      <span class="label"><span lang="fr">Projets d'équipe</span><span lang="en">Team projects</span></span>
+      <div class="mark">HUBJ-<span>R</span></div>
+      <p class="role"><span lang="fr">Le R, c'est moi : l'architecte de l'équipe.</span><span lang="en">I am the R: the team's architect.</span></p>
+      <p class="muted"><span lang="fr">L'équipe HUBJ documente ses SAÉ sur son propre site : démarche technique, choix d'architecture, difficultés et solutions. Je l'ai rejointe en deuxième année, et les projets sont depuis signés HUBJ-R. Mon rôle est de dessiner les plans et de concevoir l'infrastructure.</span><span lang="en">Team HUBJ documents its SAÉ projects on its own site: technical approach, architecture choices, challenges and solutions. I joined in second year, and projects have been signed HUBJ-R since. My role is drawing the plans and designing the infrastructure.</span></p>
+      <a class="btn main" href="https://projects.hubj.academy.skynium.fr/" style="margin-top:8px"><span lang="fr">Ouvrir le site HUBJ-R</span><span lang="en">Open the HUBJ-R site</span></a>
     </div>
-    <div class="plist reveal">
-      <a class="card" href="https://projects.hubj.academy.skynium.fr/data-center.html"><strong>Data Center Tier II</strong><small><span lang="fr">SAÉ R315 · salle serveur sans climatisation</span><span lang="en">SAÉ R315 · server room without air conditioning</span></small><span class="sig">HUBJ-R</span></a>
-      <a class="card" href="https://projects.hubj.academy.skynium.fr/sonde-meteo.html"><strong><span lang="fr">Sonde météorologique</span><span lang="en">Weather probe</span></strong><small>SAÉ 204 · STM32, BLE, MQTT, Grafana</small><span class="sig">HUBJ</span></a>
-      <a class="card" href="https://projects.hubj.academy.skynium.fr/naturalink.html"><strong>NaturaLink</strong><small><span lang="fr">SAÉ 103 &amp; 202 · surveillance de la faune urbaine</span><span lang="en">SAÉ 103 &amp; 202 · urban wildlife monitoring</span></small><span class="sig">HUBJ</span></a>
-    </div>
+    <ul class="plist">
+      <li><a href="https://projects.hubj.academy.skynium.fr/data-center.html"><strong>Data Center Tier II</strong><small><span lang="fr">SAÉ R315, salle serveur sans climatisation</span><span lang="en">SAÉ R315, server room without air conditioning</span></small><span class="sig">HUBJ-R</span></a></li>
+      <li><a href="https://projects.hubj.academy.skynium.fr/sonde-meteo.html"><strong><span lang="fr">Sonde météorologique</span><span lang="en">Weather probe</span></strong><small>SAÉ 204, STM32, BLE, MQTT, Grafana</small><span class="sig">HUBJ</span></a></li>
+      <li><a href="https://projects.hubj.academy.skynium.fr/naturalink.html"><strong>NaturaLink</strong><small><span lang="fr">SAÉ 103 et 202, surveillance de la faune urbaine</span><span lang="en">SAÉ 103 and 202, urban wildlife monitoring</span></small><span class="sig">HUBJ</span></a></li>
+    </ul>
   </div>
 </section>
 
-<!-- ═══ DÉBRIEF ═══ -->
 <style>
-.debrief{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.debrief .card{padding:26px}
-.debrief h3{font-size:26px;margin-bottom:14px}
-.debrief ul{margin:0;padding-left:18px;color:var(--metal)}
-.debrief li{margin-bottom:8px}
-.debrief .ok h3{color:#cdb8ff}.debrief .up h3{color:var(--sand)}.debrief .next{border-color:var(--violet)}
-.debrief p{color:var(--metal);margin:0}
-.debrief strong{color:var(--violet)}
-@media(max-width:900px){.debrief{grid-template-columns:1fr}}
+.review { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 clamp(28px, 5vw, 64px); margin-top: 30px; }
+.review h3 { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.review ul { margin: 0; padding: 0; list-style: none; }
+.review li { padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--metal); }
+.review .up h3 { color: var(--gold); }
+.outlook { margin-top: clamp(40px, 6vw, 64px); padding-left: clamp(18px, 3vw, 32px); border-left: 2px solid var(--violet); max-width: 860px; }
+.outlook p { font-size: clamp(18px, 2vw, 21px); line-height: 1.6; }
+.outlook strong { color: var(--violet); }
+@media (max-width: 820px) { .review { grid-template-columns: 1fr; gap: 32px; } }
 </style>
 <section class="band" data-gear="6">
   <div class="wrap">
-    <div class="sec-head"><div>
-      <span class="kicker"><span lang="fr">Débrief de fin de course</span><span lang="en">Post-race debrief</span></span>
-      <h2><span lang="fr">Bilan BUT 1 &amp; cap sur le BUT 2</span><span lang="en">BUT 1 review &amp; BUT 2 outlook</span></h2>
-    </div></div>
-    <div class="debrief">
-      <div class="card ok reveal">
+    <span class="label"><span lang="fr">Débrief</span><span lang="en">Debrief</span></span>
+    <h2><span lang="fr">Bilan du BUT 1 et cap sur le BUT 2</span><span lang="en">BUT 1 review and BUT 2 outlook</span></h2>
+    <div class="review">
+      <div>
         <h3><span lang="fr">Points forts</span><span lang="en">Strengths</span></h3>
-        <ul lang="fr"><li>Maîtrise progressive de la configuration Cisco (VLANs, routage)</li><li>Capacité à diagnostiquer et résoudre des problèmes matériels (câblage capteur)</li><li>Travail en équipe sur le projet intégratif sonde météo</li><li>Initiative dans la création d'un CV interactif bilingue</li></ul>
-        <ul lang="en"><li>Growing confidence in Cisco configuration (VLANs, routing)</li><li>Ability to diagnose and fix hardware issues (sensor wiring)</li><li>Teamwork on the integrative weather station project</li><li>Initiative in building a bilingual interactive CV</li></ul>
+        <ul lang="fr"><li>Maîtrise progressive de la configuration Cisco (VLANs, routage)</li><li>Diagnostic et résolution de problèmes matériels (câblage d'un capteur)</li><li>Travail en équipe sur le projet intégratif de sonde météo</li><li>Création à mon initiative d'un CV interactif bilingue</li></ul>
+        <ul lang="en"><li>Growing confidence with Cisco configuration (VLANs, routing)</li><li>Diagnosing and fixing hardware problems (sensor wiring)</li><li>Teamwork on the integrative weather probe project</li><li>Building a bilingual interactive CV on my own initiative</li></ul>
       </div>
-      <div class="card up reveal">
+      <div class="up">
         <h3><span lang="fr">Axes d'amélioration</span><span lang="en">Areas to improve</span></h3>
-        <ul lang="fr"><li>Approfondir les protocoles de routage dynamique (BGP, EIGRP)</li><li>Renforcer les bases en scripting (Python, Bash) pour l'automatisation réseau</li><li>Mieux documenter les projets dès le départ</li></ul>
-        <ul lang="en"><li>Deepen knowledge of dynamic routing protocols (BGP, EIGRP)</li><li>Strengthen scripting skills (Python, Bash) for network automation</li><li>Better documentation habits from the start of projects</li></ul>
-      </div>
-      <div class="card next reveal">
-        <h3><span lang="fr">Cap sur le BUT 2</span><span lang="en">Heading into BUT 2</span></h3>
-        <p lang="fr">En BUT 2, je souhaite approfondir la sécurité réseau et les architectures cloud. Mon objectif est de préparer la certification <strong>CCNA</strong> en parallèle des cours pour valider mes acquis de manière professionnelle. Le projet intégratif m'a également donné envie d'explorer davantage l'IoT et les réseaux de capteurs — un domaine qui allie mes intérêts pour les systèmes embarqués et les télécommunications.</p>
-        <p lang="en">In BUT 2, I want to go deeper into network security and cloud architectures. My goal is to prepare the <strong>CCNA</strong> certification alongside my coursework to validate my skills professionally. The integrative project also made me want to explore IoT and sensor networks further — a field that combines my interests in embedded systems and telecommunications.</p>
+        <ul lang="fr"><li>Approfondir le routage dynamique (BGP, EIGRP)</li><li>Renforcer le scripting (Python, Bash) pour automatiser le réseau</li><li>Documenter les projets dès le départ</li></ul>
+        <ul lang="en"><li>Go deeper into dynamic routing (BGP, EIGRP)</li><li>Strengthen scripting (Python, Bash) to automate networks</li><li>Document projects from day one</li></ul>
       </div>
     </div>
-    <div class="btns" style="margin-top:36px;justify-content:center"><a class="btn main" href="contact.html"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></a></div>
+    <div class="outlook">
+      <span class="label"><span lang="fr">Cap sur le BUT 2</span><span lang="en">Heading into BUT 2</span></span>
+      <p lang="fr">En BUT 2, je veux approfondir la sécurité réseau et les architectures cloud, et préparer la certification <strong>CCNA</strong> en parallèle des cours pour valider mes acquis. Le projet intégratif m'a aussi donné envie d'explorer l'IoT et les réseaux de capteurs, un domaine qui relie les systèmes embarqués et les télécommunications.</p>
+      <p lang="en">In BUT 2, I want to go deeper into network security and cloud architectures, and prepare the <strong>CCNA</strong> certification alongside my courses to validate my skills. The integrative project also made me want to explore IoT and sensor networks, a field that links embedded systems and telecommunications.</p>
+    </div>
+    <div class="btns" style="margin-top:40px"><a class="btn main" href="contact.html"><span lang="fr">Me contacter</span><span lang="en">Contact me</span></a><a class="btn" href="passions.html"><span lang="fr">Voir mes passions</span><span lang="en">See my passions</span></a></div>
   </div>
 </section>
 
-<div class="road"></div>
+</main>
+
 <footer class="foot"><div class="wrap">
-  <span>© 2026 Rayane Ouertani — Portfolio BUT R&amp;T · IUT de Luminy</span>
+  <span>© 2026 Rayane Ouertani, portfolio BUT R&amp;T, IUT de Luminy</span>
   <a href="https://www.linkedin.com/in/rayane-ouertani/">LinkedIn</a>
 </div></footer>
 

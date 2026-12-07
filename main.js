@@ -1,13 +1,12 @@
-// Portfolio Rayane Ouertani — script commun à toutes les pages
+// Script commun : langue, compte-tours, jauges, allumage des phares.
 {
   const root = document.documentElement;
 
-  // ── Langue FR / EN (mémorisée d'une page à l'autre) ──
   const setLang = (l) => {
     root.dataset.lang = l;
     root.lang = l;
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === l));
-    document.querySelectorAll('[data-ph-fr]').forEach(el => el.placeholder = el.dataset['ph' + (l === 'fr' ? 'Fr' : 'En')]);
+    document.querySelectorAll('[data-ph-fr]').forEach(el => { el.placeholder = l === 'fr' ? el.dataset.phFr : el.dataset.phEn; });
     try { localStorage.setItem('lang', l); } catch (e) {}
   };
   let saved = 'fr';
@@ -15,7 +14,7 @@
   setLang(saved);
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
 
-  // ── Compte-tours (scroll) + rapport engagé (section visible) ──
+  // L'aiguille suit la progression dans la page, le rapport indique la section lue.
   const needle = document.querySelector('.tacho .needle');
   const rpm = document.querySelector('.rpm');
   const gear = document.querySelector('.gear');
@@ -33,27 +32,30 @@
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('[data-gear]').forEach(s => gearObs.observe(s));
 
-  // ── Jauges de compétences : balayage "mise du contact" puis niveau réel ──
-  const ARC = 245; // longueur de l'arc de 270° (r = 52)
+  // Jauges : l'aiguille monte en butée puis revient au niveau, comme à la mise du contact.
+  const ARC = 245; // arc de 270° pour r = 52
   const gaugeObs = new IntersectionObserver((entries) => {
     entries.forEach(e => {
       if (!e.isIntersecting) return;
-      const g = e.target, v = +g.dataset.v;
-      const fill = g.querySelector('.fill'), nd = g.querySelector('.nd');
-      const show = (val) => {
-        fill.style.strokeDasharray = `${ARC * val / 100} 400`;
-        nd.style.transform = `rotate(${-135 + 270 * val / 100}deg)`;
+      const g = e.target;
+      const fill = g.querySelector('.fill');
+      const nd = g.querySelector('.nd');
+      const show = (v) => {
+        fill.style.strokeDasharray = `${ARC * v / 100} 400`;
+        nd.style.transform = `rotate(${-135 + 270 * v / 100}deg)`;
       };
       show(100);
-      setTimeout(() => show(v), 650);
+      setTimeout(() => show(+g.dataset.v), 700);
       gaugeObs.unobserve(g);
     });
   }, { threshold: .5 });
   document.querySelectorAll('.gauge').forEach(g => gaugeObs.observe(g));
 
-  // ── Apparition douce des blocs ──
-  const revObs = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revObs.unobserve(e.target); } });
-  }, { threshold: .12 });
-  document.querySelectorAll('.reveal').forEach(el => revObs.observe(el));
+  // Phares : la séquence se joue au chargement, le bouton la rejoue.
+  const ign = document.querySelector('.ign');
+  if (ign) {
+    const start = () => { ign.classList.remove('on'); void ign.offsetWidth; ign.classList.add('on'); };
+    setTimeout(start, 250);
+    document.querySelector('.replay')?.addEventListener('click', start);
+  }
 }
